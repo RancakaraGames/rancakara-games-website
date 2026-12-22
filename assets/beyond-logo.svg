@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">BEYOND — Beyond the City</title><desc id="desc">Metallic silver BEYOND lettering with a crimson accent and the subtitle Beyond the City.</desc>
+<defs>
+ <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".22" stop-color="#aeb4bb"/><stop offset=".48" stop-color="#f4f5f6"/><stop offset=".72" stop-color="#727a84"/><stop offset="1" stop-color="#dce0e4"/></linearGradient>
+ <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff6a62"/><stop offset=".5" stop-color="#d52e2e"/><stop offset="1" stop-color="#6e1118"/></linearGradient>
+ <filter id="shadow" x="-10%" y="-20%" width="120%" height="150%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="7"/><feComponentTransfer><feFuncA type="linear" slope=".7"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g filter="url(#shadow)" text-anchor="middle" font-family="Impact,'Arial Narrow',sans-serif" font-weight="900" font-stretch="condensed">
+ <text x="600" y="220" font-size="220" letter-spacing="-7" fill="#090a0c" stroke="#252a30" stroke-width="16" paint-order="stroke">BEYOND</text>
+ <text x="600" y="210" font-size="220" letter-spacing="-7" fill="url(#metal)" stroke="#3c4249" stroke-width="5" paint-order="stroke">BEYOND</text>
+</g>
+<path d="M548 33 L626 33 L690 111 L643 153 Z" fill="url(#red)" stroke="#4b1116" stroke-width="7"/>
+<path d="M553 41 L620 41 L673 106" fill="none" stroke="#ffb0a8" stroke-opacity=".65" stroke-width="5"/>
+<g fill="none" stroke="#9c2528" stroke-width="3"><path d="M70 286 H305"/><path d="M895 286 H1130"/></g>
+<text x="600" y="301" text-anchor="middle" fill="url(#metal)" stroke="#333940" stroke-width="1" paint-order="stroke" font-family="Arial,sans-serif" font-size="37" font-weight="700" letter-spacing="15">BEYOND THE CITY</text>
+</svg>
