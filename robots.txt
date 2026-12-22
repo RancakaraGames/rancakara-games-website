@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rancakaragames.github.io/rancakara-games-website/sitemap.xml
