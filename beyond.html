@@ -4,7 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#090909">
-<meta name="description" content="Official project page for BEYOND: Beyond the City, an original 3D open-world game in development by Rancakara Games.">
+<meta name="description" content="Kenali BEYOND: Beyond the City, proyek game open-world 3D original yang sedang dikembangkan Rancakara Games.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rancakara Games">
+<meta property="og:title" content="BEYOND: Beyond the City — Rancakara Games">
+<meta property="og:description" content="Ikuti arah dan perjalanan pengembangan BEYOND, proyek open-world 3D original dari Rancakara Games.">
+<meta property="og:url" content="https://rancakaragames.github.io/rancakara-games-website/beyond.html">
+<meta name="twitter:card" content="summary">
 <title>BEYOND — Beyond the City | Rancakara Games</title>
 <link rel="icon" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,7 +18,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#0b0b0c;--panel:#121214;--line:#29292c;--muted:#99999f;--text:#f2f0ed;--red:#d83a35;--display:"Barlow Condensed",Impact,sans-serif;--body:Inter,Arial,sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.7 var(--body)}a{color:inherit;text-decoration:none}::selection{background:var(--red);color:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.7 var(--body)}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:2px solid #ef7770;outline-offset:4px}.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}::selection{background:var(--red);color:#fff}
 .header{height:78px;padding:0 clamp(22px,6vw,92px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12;background:#0b0b0cf2;position:sticky;top:0;z-index:20;backdrop-filter:blur(14px)}
 .brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:2px;font-size:12px;line-height:1.1}.brand b{width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--red);font:800 24px var(--display);transform:skew(-8deg)}.brand small{display:block;color:#a6a6a8;font-size:8px;letter-spacing:4px;margin-top:5px}
 nav{display:flex;gap:clamp(18px,3vw,42px)}nav a{font-size:10px;letter-spacing:1.8px;color:#aaa}nav a:hover,nav a.active{color:#fff}.menu{display:none;background:none;border:1px solid var(--line);color:#fff;padding:8px 11px;font-size:18px}
@@ -30,19 +36,19 @@ footer{padding:48px clamp(24px,7vw,100px) 22px;background:#080809;border-top:1px
 <body>
 <header class="header">
 <a class="brand" href="index.html"><b>R</b><span>RANCAKARA<small>GAMES</small></span></a>
-<button class="menu" aria-label="Toggle menu" aria-expanded="false">☰</button>
-<nav><a href="index.html">HOME</a><a class="active" href="games.html">GAMES</a><a href="news.html">NEWSWIRE</a><a href="studio.html">STUDIO</a><a href="support.html">SUPPORT</a></nav>
+<button class="menu" type="button" aria-label="Toggle navigation menu" aria-controls="main-nav" aria-expanded="false">☰</button>
+<nav id="main-nav" aria-label="Main navigation"><a href="index.html">HOME</a><a class="active" href="games.html" aria-current="page">GAMES</a><a href="news.html">NEWSWIRE</a><a href="studio.html">STUDIO</a><a href="support.html">SUPPORT</a></nav>
 </header>
 <main>
 <section class="hero">
-<div class="hero-copy"><p class="eyebrow">RANCAKARA GAMES PRESENTS · PROJECT 001</p><img class="hero-logo" src="assets/beyond-logo.svg" alt="BEYOND — Beyond the City"><p class="hero-note">A WORLD WITHOUT A FINISH LINE.</p><div class="actions"><a class="btn" href="#project">DISCOVER THE PROJECT</a><a class="btn ghost" href="news.html">DEVELOPMENT LOG ↗</a></div></div>
+<div class="hero-copy"><p class="eyebrow">RANCAKARA GAMES PRESENTS · PROJECT 001</p><h1 class="visually-hidden">BEYOND: Beyond the City</h1><img class="hero-logo" src="assets/beyond-logo.svg" alt="BEYOND — Beyond the City"><p class="hero-note">A WORLD WITHOUT A FINISH LINE.</p><div class="actions"><a class="btn" href="#project">DISCOVER THE PROJECT</a><a class="btn ghost" href="news.html">DEVELOPMENT LOG ↗</a></div></div>
 <span class="hero-index">BEYOND / PROJECT 001</span>
 </section>
 <section class="wrap intro" id="project">
 <div><p class="eyebrow">THE PROJECT</p><h2>THE CITY IS<br><em>JUST THE BEGINNING.</em></h2></div>
 <div class="intro-copy"><p><strong>BEYOND: Beyond the City</strong> adalah proyek game open-world 3D original dari Rancakara Games. Sebuah dunia yang sedang kami bangun dari awal, dengan ambisi menghadirkan kebebasan menjelajah dan pengalaman bermain yang terus berkembang.</p><p>Proyek ini masih berada dalam tahap pengembangan awal. Cerita, karakter, fitur, platform, dan tanggal rilis belum diumumkan secara resmi.</p></div>
 </section>
-<section class="wrap"><div class="facts"><div><span>PROJECT</span><strong>BEYOND</strong></div><div><span>GENRE DIRECTION</span><strong>OPEN WORLD</strong></div><div><span>DIMENSION</span><strong>3D</strong></div><div><span>STATUS</span><strong>IN DEVELOPMENT</strong></div></div></section>
+<section class="wrap"><div class="facts"><div><span>PROJECT</span><strong>BEYOND</strong></div><div><span>GENRE DIRECTION</span><strong>OPEN WORLD</strong></div><div><span>DIMENSION</span><strong>3D</strong></div><div><span>STATUS</span><strong role="status" aria-label="Project status: in development">IN DEVELOPMENT</strong></div></div></section>
 <section class="world"><div class="wrap"><div class="world-head"><div><p class="eyebrow">A FIRST LOOK</p><h2 class="section-title">A CITY IN<br><em>THE MAKING.</em></h2></div><p>Ini adalah artwork konsep awal untuk menggambarkan suasana dan arah visual BEYOND. Bukan cuplikan gameplay atau representasi final dari dunia game.</p></div><div class="world-panel"><div class="world-caption"><span>EARLY VISUAL DIRECTION</span><h3>BEYOND THE CITY</h3></div></div></div></section>
 <section class="wrap focus"><p class="eyebrow">BEHIND THE PROJECT</p><h2 class="section-title">BUILT WITH<br><em>PURPOSE.</em></h2><div class="focus-grid">
 <article><span>01 / FOUNDATION</span><h3>BUILD THE BASE</h3><p>Menyusun fondasi proyek dan menentukan arah teknis yang sesuai dengan skala pengembangan.</p></article>
