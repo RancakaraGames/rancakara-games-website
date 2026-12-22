@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#191a28"/><stop offset=".42" stop-color="#743e45"/><stop offset=".68" stop-color="#e18a5b"/><stop offset="1" stop-color="#19171d"/></linearGradient>
+ <linearGradient id="road" x2="0" y2="1"><stop stop-color="#28242a"/><stop offset="1" stop-color="#08090d"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#39404c"/><stop offset="1" stop-color="#11131b"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe0a4"/><stop offset="1" stop-color="#df7654"/></linearGradient>
+ <pattern id="windows" width="34" height="38" patternUnits="userSpaceOnUse"><rect x="7" y="8" width="10" height="17" fill="#f6b47c" opacity=".42"/><rect x="23" y="8" width="5" height="17" fill="#a9c0d2" opacity=".22"/></pattern>
+ <linearGradient id="reflection" x2="0" y2="1"><stop stop-color="#e68c69" stop-opacity=".7"/><stop offset="1" stop-color="#e68c69" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1600" height="760" fill="url(#sky)"/>
+<circle cx="1210" cy="305" r="112" fill="url(#sun)" opacity=".9"/>
+<path d="M0 370 Q330 300 620 360 T1200 350 T1600 320 V520 H0Z" fill="#30232b" opacity=".48"/>
+<!-- skyline -->
+<g stroke="#0d1018" stroke-width="5">
+<path d="M0 330h120v-105h76v105h62V190h110v140h45V250h95v80h65V140h118v190h40V230h90v100h65V105h120v225h40V210h95v120h55V165h100v165h45V235h120v95h60V190h95v140h60v430H0Z" fill="#171821"/>
+<path d="M0 330h120v-105h76v105h62V190h110v140h45V250h95v80h65V140h118v190h40V230h90v100h65V105h120v225h40V210h95v120h55V165h100v165h45V235h120v95h60V190h95v140h60v430H0Z" fill="url(#windows)" stroke="none"/>
+</g>
+<g fill="#10131b">
+<rect x="515" y="80" width="122" height="540"/><rect x="545" y="48" width="62" height="32"/><path d="M574 48V0h5v48" stroke="#d8a17d" stroke-width="3"/>
+<rect x="880" y="150" width="155" height="470"/><rect x="1080" y="225" width="130" height="395"/><rect x="1330" y="180" width="155" height="440"/>
+</g>
+<g fill="url(#windows)" opacity=".8"><rect x="515" y="80" width="122" height="540"/><rect x="880" y="150" width="155" height="470"/><rect x="1080" y="225" width="130" height="395"/><rect x="1330" y="180" width="155" height="440"/></g>
+<!-- elevated highway -->
+<path d="M0 470 Q650 405 1600 470" fill="none" stroke="#0c0e13" stroke-width="45"/><path d="M0 453 Q650 388 1600 453" fill="none" stroke="#777078" stroke-width="3" opacity=".7"/>
+<path d="M180 463v125M430 442v150M780 430v165M1130 440v160M1450 458v130" stroke="#12141a" stroke-width="14"/>
+<!-- road -->
+<path d="M0 560 L1600 520 V760 H0Z" fill="url(#road)"/>
+<path d="M760 545 L815 545 1000 760H650Z" fill="#f1a16f" opacity=".13"/>
+<path d="M780 585l-12 48M830 585l-7 48M880 585l-2 48" stroke="#e7c8a6" stroke-width="5" opacity=".5"/>
+<path d="M0 680 Q420 600 800 650 T1600 640" fill="none" stroke="#b65d4f" stroke-width="5" opacity=".25"/>
+<!-- car silhouettes -->
+<g transform="translate(1080 575)">
+<path d="M0 82l24-43 78-27h140l55 37 28 33-4 37H0Z" fill="#090b10" stroke="#a34c48" stroke-width="3"/>
+<path d="M75 40l35-22h105l42 25Z" fill="#28313b" stroke="#8e7777" stroke-width="2"/>
+<path d="M15 83h300" stroke="#e45d53" stroke-width="7"/><rect x="30" y="105" width="60" height="28" rx="10" fill="#050609"/><rect x="245" y="105" width="60" height="28" rx="10" fill="#050609"/>
+</g>
+<g transform="translate(470 625) scale(.55)"><path d="M0 82l24-43 78-27h140l55 37 28 33-4 37H0Z" fill="#080a0e" stroke="#e27d61" stroke-width="3"/><path d="M75 40l35-22h105l42 25Z" fill="#30333b"/></g>
+<!-- palms -->
+<g stroke="#12151a" stroke-width="12" fill="none"><path d="M120 500Q100 250 145 100M145 120q-100-65-130-10M145 120q20-95 105-95M145 120q70-55 130-25M145 120q-20-90-75-115"/><path d="M1510 500q25-240-20-365M1490 150q-85-70-135-25M1490 150q20-95 105-85M1490 150q75-60 110-20"/></g>
+<rect width="1600" height="760" fill="#080910" opacity=".18"/>
+</svg>
