@@ -144,3 +144,17 @@ footer{padding:clamp(38px,5vw,54px) clamp(24px,7vw,100px) 22px;background:#08080
 /* Icon-only appearance control. */
 .header .theme-toggle{width:40px;min-width:40px;height:40px;padding:0;gap:0}
 .theme-toggle-icon{font-size:19px}
+
+
+/* Unified brand and desktop navigation baseline */
+.header .brand{display:flex;align-items:center;gap:11px;flex-shrink:0;font-weight:800;letter-spacing:2px;font-size:12px;line-height:1.1}
+.header .brand b{width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--red);color:#fff;font:800 24px var(--display);transform:skew(-8deg)}
+.header .brand span{display:block}
+.header .brand small{display:block;color:#a6a6a8;font-size:8px;letter-spacing:4px;margin-top:5px}
+.header nav a{display:flex;align-items:center;min-height:44px;font-size:10px;letter-spacing:1.8px;color:#aaa;transition:color .2s}
+.header nav a:hover,.header nav a.active,.header nav a[aria-current="page"]{color:#fff}
+.header nav a.active:after,.header nav a[aria-current="page"]:after{content:"";display:block;width:17px;height:2px;background:var(--red);margin-top:7px}
+:root[data-theme="light"] .header .brand b{color:#242321}
+:root[data-theme="light"] .header .brand small{color:#777}
+:root[data-theme="light"] .header nav a{color:#625f5b}
+:root[data-theme="light"] .header nav a:hover,:root[data-theme="light"] .header nav a.active,:root[data-theme="light"] .header nav a[aria-current="page"]{color:#242321}
