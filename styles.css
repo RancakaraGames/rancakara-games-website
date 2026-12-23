@@ -36,9 +36,4 @@ footer{padding:clamp(38px,5vw,54px) clamp(24px,7vw,100px) 22px;background:#08080
 /* Shared accessibility utility */
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
-/* Shared global layout safeguards and accessibility */
-html{max-width:100%;overflow-x:clip}
-body{max-width:100%;overflow-x:clip}
-img,svg,video,canvas{max-width:100%}
-:focus-visible{outline:2px solid #ef7770;outline-offset:4px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
