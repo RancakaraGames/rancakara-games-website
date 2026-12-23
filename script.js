@@ -44,8 +44,8 @@ const applyTheme=theme=>{
     themeToggle.setAttribute('aria-pressed',String(lightMode));
     themeToggle.setAttribute('aria-label',lightMode?'Switch to dark mode':'Switch to light mode');
     themeToggle.innerHTML=lightMode
-      ? '<span class="theme-toggle-icon" aria-hidden="true">☾</span><span>DARK MODE</span>'
-      : '<span class="theme-toggle-icon" aria-hidden="true">☼</span><span>LIGHT MODE</span>';
+      ? '<span class="theme-toggle-icon" aria-hidden="true">☾</span>'
+      : '<span class="theme-toggle-icon" aria-hidden="true">☼</span>';
   }
 };
 
