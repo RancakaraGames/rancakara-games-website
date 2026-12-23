@@ -65,6 +65,23 @@ footer{padding:clamp(38px,5vw,54px) clamp(24px,7vw,100px) 22px;background:#08080
 .footer-bottom{border-top:1px solid #252528;padding-top:18px;display:flex;justify-content:space-between;align-items:center;gap:12px 20px;flex-wrap:wrap;color:#888;font-size:9px;letter-spacing:1.1px}
 .footer-bottom a{display:inline-flex;align-items:center;min-height:44px;color:inherit}
 @media(max-width:760px){footer{padding:36px 24px 18px}.footer-main{align-items:flex-start;flex-direction:column;gap:18px;padding-bottom:26px}.footer-main>strong{text-align:left;font-size:20px}.footer-bottom{align-items:flex-start;flex-direction:column;gap:5px;font-size:9px}}
+
+/* Shared header and navigation system */
+.header{display:flex;align-items:center;justify-content:space-between}
+.header .brand{flex-shrink:0}
+.header .brand b{color:#fff}
+.header nav{align-items:center}
+.header nav a{display:flex;align-items:center;min-height:44px}
+.menu{min-width:44px;min-height:44px;align-items:center;justify-content:center}
+@media(max-width:760px){
+.header{height:66px}
+.header nav{display:none;position:absolute;top:66px;left:0;right:0;z-index:30;background:#101012;padding:16px 25px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:4px}
+.header nav.open{display:flex}
+.header nav a{min-height:44px;padding:8px 0}
+.header nav a.active:after{display:none}
+.header nav a[aria-current="page"]{color:#fff}
+.header nav a[aria-current="page"]:after{content:"";display:block;width:17px;height:2px;background:var(--red);margin-top:7px}
+}
 </style></head><body><header class="header"><a class="brand" href="index.html"><b>R</b><span>RANCAKARA<small>GAMES</small></span></a><button class="menu" type="button" aria-label="Toggle navigation menu" aria-controls="main-nav" aria-expanded="false">☰</button><nav id="main-nav" aria-label="Main navigation"><a href="index.html">HOME</a><a href="games.html">GAMES</a><a class="active" aria-current="page" href="news.html">NEWSWIRE</a><a href="studio.html">STUDIO</a><a href="support.html">SUPPORT</a></nav></header><main class="subpage"><div class="subpage-top"><p class="eyebrow">NEWSWIRE — RANCAKARA GAMES</p><h1>THE LATEST.</h1></div><section class="subpage-content"><article class="article" id="studio-announcement"><time datetime="2026-12-23">23 DEC 2026 · STUDIO ANNOUNCEMENT</time><h2>SETTING THE DIRECTION.</h2><p>BEYOND: Beyond the City adalah proyek game open-world 3D original yang sedang dikembangkan oleh Rancakara Games. Melalui website ini, kami akan membagikan arah proyek, catatan pengembangan, dan pengumuman resmi seiring perjalanan studio.</p><p>Saat ini, fokus kami adalah membangun fondasi proyek dan menentukan karakter dunia yang ingin kami ciptakan. Ini adalah tahap awal perjalanan BEYOND; detail fitur, platform, dan tanggal rilis belum diumumkan.</p></article><section class="newswire-guide" aria-labelledby="newswire-guide-title"><div class="newswire-guide-head"><p class="eyebrow">THE OFFICIAL SOURCE</p><h2 id="newswire-guide-title">WHAT YOU'LL <em>FIND HERE.</em></h2></div><div class="newswire-guide-grid"><article><span>01</span><h3>STUDIO NEWS</h3><p>Pengumuman resmi dan kabar penting dari Rancakara Games.</p></article><article><span>02</span><h3>DEVELOPMENT LOG</h3><p>Catatan proses, arah pengembangan, dan keputusan proyek yang siap dibagikan.</p></article><article><span>03</span><h3>PROJECT UPDATES</h3><p>Informasi perkembangan BEYOND dan proyek lain saat ada kabar terkonfirmasi.</p></article></div><p class="newswire-note">Kami hanya akan membagikan informasi yang sudah siap diumumkan. Jadwal rilis atau fitur yang belum dipastikan tidak akan disajikan sebagai janji.</p></section><section class="devlog">
 <div class="devlog-heading"><div><p class="eyebrow red">BEYOND: BEYOND THE CITY</p><h2>DEVELOPMENT<br><em>LOG.</em></h2></div><p>Catatan singkat tentang arah, keputusan, dan langkah yang membentuk proyek BEYOND. Update akan ditambahkan seiring perkembangan nyata proyek.</p></div>
 <article class="devlog-entry">
