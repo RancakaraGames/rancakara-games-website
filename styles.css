@@ -97,3 +97,37 @@ footer{padding:clamp(38px,5vw,54px) clamp(24px,7vw,100px) 22px;background:#08080
   .header nav .theme-toggle{align-self:flex-start;margin-top:8px;min-height:42px}
   :root[data-theme="light"] .header nav a[aria-current="page"]{color:#242321}
 }
+
+/* Correct theme control order and keep the hamburger at the far right. */
+.header{gap:12px}
+.header nav{order:2}
+.header .theme-toggle{order:3;flex:0 0 auto}
+.header .menu{order:4;flex:0 0 44px}
+.header .brand{order:1}
+@media(max-width:760px){
+  .header .theme-toggle{margin-left:auto;min-height:40px}
+  .header .menu{margin-left:0}
+}
+/* Additional light-theme surfaces used by page-specific layouts. */
+:root[data-theme="light"] .featured,
+:root[data-theme="light"] .studio-band,
+:root[data-theme="light"] .support-panel,
+:root[data-theme="light"] .support-status,
+:root[data-theme="light"] .download-panel,
+:root[data-theme="light"] .platform-card{background-color:#e9e6e0;border-color:#d2cec6}
+:root[data-theme="light"] .subpage-top,
+:root[data-theme="light"] .subpage-content{color:#242321}
+:root[data-theme="light"] .article h2,
+:root[data-theme="light"] .studio-page-copy h2,
+:root[data-theme="light"] .support-faq h2,
+:root[data-theme="light"] .download-panel h2,
+:root[data-theme="light"] .feature-info h3{color:#242321}
+:root[data-theme="light"] .article p,
+:root[data-theme="light"] .studio-page-copy p,
+:root[data-theme="light"] .support-intro>p:last-child,
+:root[data-theme="light"] .support-faq article p,
+:root[data-theme="light"] .download-panel p,
+:root[data-theme="light"] .platform-card p{color:#625f5b}
+:root[data-theme="light"] .btc-facts,
+:root[data-theme="light"] .btc-facts div{border-color:#d2cec6}
+:root[data-theme="light"] .btc-facts strong{color:#242321}
