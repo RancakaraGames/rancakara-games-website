@@ -140,3 +140,7 @@ footer{padding:clamp(38px,5vw,54px) clamp(24px,7vw,100px) 22px;background:#08080
 :root[data-theme="light"] .btc-facts,
 :root[data-theme="light"] .btc-facts div{border-color:#d2cec6}
 :root[data-theme="light"] .btc-facts strong{color:#242321}
+
+/* Icon-only appearance control. */
+.header .theme-toggle{width:40px;min-width:40px;height:40px;padding:0;gap:0}
+.theme-toggle-icon{font-size:19px}
