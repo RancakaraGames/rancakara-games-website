@@ -22,9 +22,10 @@ footer{padding:clamp(38px,5vw,54px) clamp(24px,7vw,100px) 22px;background:#08080
 .header .brand b{color:#fff}
 .header nav{display:flex;align-items:center;gap:clamp(18px,3vw,42px)}
 .header nav a{display:flex;align-items:center;min-height:44px}
-.menu{min-width:44px;min-height:44px;align-items:center;justify-content:center}
+.menu{display:none;min-width:44px;min-height:44px;align-items:center;justify-content:center;padding:8px 11px;border:1px solid var(--line);background:transparent;color:var(--text);font:inherit;font-size:18px;line-height:1;cursor:pointer}
 @media(max-width:760px){
 .header{height:66px}
+.menu{display:inline-flex}
 .header nav{display:none;position:absolute;top:66px;left:0;right:0;z-index:30;background:#101012;padding:16px 25px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:4px}
 .header nav.open{display:flex}
 .header nav a{min-height:44px;padding:8px 0}
