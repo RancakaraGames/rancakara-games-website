@@ -24,3 +24,6 @@ footer{padding:clamp(38px,5vw,54px) clamp(24px,7vw,100px) 22px;background:#08080
 .header nav a[aria-current="page"]{color:#fff}
 .header nav a[aria-current="page"]:after{content:"";display:block;width:17px;height:2px;background:var(--red);margin-top:7px}
 }
+
+/* Shared accessibility utility */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
