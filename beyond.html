@@ -43,6 +43,18 @@ footer{padding:48px clamp(24px,7vw,100px) 22px;background:#080809;border-top:1px
 @media(max-width:760px){.header{height:66px}.menu{display:flex;min-width:44px;min-height:44px;align-items:center;justify-content:center}nav{display:none;position:absolute;top:66px;left:0;right:0;background:#101012;padding:20px 25px 25px;border-bottom:1px solid var(--line);flex-direction:column;gap:8px}nav a{display:flex;align-items:center;min-height:44px;padding:8px 0}nav.open{display:flex}.hero{min-height:610px;padding:75px 7%;background-position:58% center}.hero-logo{width:min(100%,620px)}.intro{grid-template-columns:1fr;gap:22px;padding:72px 0}.facts{grid-template-columns:1fr 1fr;margin-bottom:70px}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}.world{padding:70px 0}.world-head{display:block}.world-head>p{margin-top:18px}.world-panel{min-height:270px}.world-caption{left:22px;bottom:20px}.focus{padding:72px 0}.focus-grid{grid-template-columns:1fr}.focus-grid article{min-height:0;border-right:0;border-bottom:1px solid var(--line);padding:23px}.focus-grid article:last-child{border:0}.focus-grid h3{margin:12px 0 5px}.updates{grid-template-columns:1fr;gap:15px;padding:70px 0}.footer-main{align-items:flex-start;gap:25px}.footer-main>strong{font-size:19px}.footer-bottom{flex-direction:column;gap:9px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
+
+/* Project information and announcement clarity */
+.project-brief{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);margin:0 0 100px;background:linear-gradient(110deg,#151517,#101012)}
+.project-brief article{padding:28px 30px}
+.project-brief article+article{border-left:1px solid var(--line)}
+.project-brief .eyebrow{margin-bottom:12px}
+.project-brief h3{font:800 29px/.95 var(--display);margin:0 0 13px}
+.project-brief p{font-size:11px;line-height:1.9;color:#999;margin:0}
+.project-brief strong{color:#eee}
+.project-brief a{display:inline-block;margin-top:15px;font-size:9px;letter-spacing:1.3px;font-weight:700;color:#f07870}
+@media(max-width:760px){.project-brief{grid-template-columns:1fr;margin-bottom:70px}.project-brief article{padding:23px}.project-brief article+article{border-left:0;border-top:1px solid var(--line)}.project-brief h3{font-size:26px}}
+
 </style>
 <link rel="stylesheet" href="styles.css?v=theme-4">
 
@@ -65,6 +77,10 @@ footer{padding:48px clamp(24px,7vw,100px) 22px;background:#080809;border-top:1px
 <div class="intro-copy"><p><strong>BEYOND: Beyond the City</strong> adalah proyek game open-world 3D original dari Rancakara Games. Sebuah dunia yang sedang kami bangun dari awal, dengan ambisi menghadirkan kebebasan menjelajah dan pengalaman bermain yang terus berkembang.</p><p>Proyek ini masih berada dalam tahap pengembangan awal. Cerita, karakter, fitur, platform, dan tanggal rilis belum diumumkan secara resmi.</p></div>
 </section>
 <section class="wrap"><div class="facts"><div><span>PROJECT</span><strong>BEYOND</strong></div><div><span>GENRE DIRECTION</span><strong>OPEN WORLD</strong></div><div><span>DIMENSION</span><strong>3D</strong></div><div><span>STATUS</span><strong role="status" aria-label="Project status: in development">IN DEVELOPMENT</strong></div></div></section>
+<section class="wrap project-brief" aria-label="Informasi resmi proyek">
+<article><p class="eyebrow">CONFIRMED DIRECTION</p><h3>WHAT WE CAN SHARE.</h3><p>BEYOND adalah <strong>proyek game open-world 3D original</strong> yang sedang dikembangkan Rancakara Games. Arah dan detail proyek akan diperjelas melalui pengembangan serta pengumuman resmi.</p><a href="news.html">READ OFFICIAL UPDATES ↗</a></article>
+<article><p class="eyebrow">NOT ANNOUNCED YET</p><h3>WHAT'S STILL OPEN.</h3><p>Detail gameplay, cerita, karakter, platform, spesifikasi perangkat, dan tanggal rilis <strong>belum diumumkan</strong>. Belum ada build publik yang tersedia untuk diunduh.</p><a href="downloads.html">CHECK RELEASE STATUS ↗</a></article>
+</section>
 <section class="world"><div class="wrap"><div class="world-head"><div><p class="eyebrow">A FIRST LOOK</p><h2 class="section-title">A CITY IN<br><em>THE MAKING.</em></h2></div><p>Ini adalah artwork konsep awal untuk menggambarkan suasana dan arah visual BEYOND. Bukan cuplikan gameplay atau representasi final dari dunia game.</p></div><div class="world-panel"><div class="world-caption"><span>EARLY VISUAL DIRECTION</span><h3>BEYOND THE CITY</h3></div></div></div></section>
 <section class="wrap focus"><p class="eyebrow">BEHIND THE PROJECT</p><h2 class="section-title">BUILT WITH<br><em>PURPOSE.</em></h2><div class="focus-grid">
 <article><span>01 / FOUNDATION</span><h3>BUILD THE BASE</h3><p>Menyusun fondasi proyek dan menentukan arah teknis yang sesuai dengan skala pengembangan.</p></article>
