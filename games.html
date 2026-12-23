@@ -60,6 +60,14 @@ html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text)
 @media(max-width:760px){.btc-development{padding:42px 0 55px;margin-bottom:45px}.btc-development-head{grid-template-columns:1fr;gap:16px}.btc-priorities{grid-template-columns:1fr}.btc-priorities article{min-height:0;border-right:0;border-bottom:1px solid var(--line);padding:23px}.btc-priorities article:last-child{border-bottom:0}.btc-priorities h3{margin:13px 0 6px}}
 
 a:focus-visible,button:focus-visible{outline:2px solid #ef7770;outline-offset:4px}
+
+/* Shared footer system */
+footer{padding:clamp(38px,5vw,54px) clamp(24px,7vw,100px) 22px;background:#080809;border-top:1px solid var(--line)}
+.footer-main{display:flex;justify-content:space-between;align-items:center;gap:30px;padding-bottom:38px}
+.footer-main>strong{font:800 clamp(19px,2vw,26px)/.98 var(--display);text-align:right;letter-spacing:1px}
+.footer-bottom{border-top:1px solid #252528;padding-top:18px;display:flex;justify-content:space-between;align-items:center;gap:12px 20px;flex-wrap:wrap;color:#888;font-size:9px;letter-spacing:1.1px}
+.footer-bottom a{display:inline-flex;align-items:center;min-height:44px;color:inherit}
+@media(max-width:760px){footer{padding:36px 24px 18px}.footer-main{align-items:flex-start;flex-direction:column;gap:18px;padding-bottom:26px}.footer-main>strong{text-align:left;font-size:20px}.footer-bottom{align-items:flex-start;flex-direction:column;gap:5px;font-size:9px}}
 </style>
 </head>
 <body>
