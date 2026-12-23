@@ -66,7 +66,22 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);fon
 
 
 
-</style>
+
+/* Featured title status strip */
+.games-status{display:grid;grid-template-columns:1.2fr repeat(3,1fr);border:1px solid var(--line);background:linear-gradient(110deg,#171719,#101012);margin:0 0 58px}
+.games-status-lead{padding:22px 25px;border-right:1px solid var(--line)}
+.games-status-lead .eyebrow{margin-bottom:8px}
+.games-status-lead h2{font:800 27px/.95 var(--display);margin:0}
+.games-status-item{padding:20px 17px;display:flex;flex-direction:column;justify-content:center;gap:8px;border-right:1px solid var(--line)}
+.games-status-item:last-child{border-right:0}
+.games-status-item span{font-size:8px;letter-spacing:1.4px;color:#888}
+.games-status-item strong{font:700 17px var(--display);color:#eee}
+.games-next{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:26px 28px;margin:0 0 12px;border:1px solid var(--line);background:linear-gradient(100deg,#171719,#101012)}
+.games-next h3{font:800 26px/.95 var(--display);margin:0 0 7px}
+.games-next p{font-size:11px;line-height:1.8;color:#999;margin:0}
+.games-next .btn{flex:0 0 auto}
+@media(max-width:760px){.games-status{grid-template-columns:1fr 1fr;margin-bottom:43px}.games-status-lead{grid-column:1/-1;border-right:0;border-bottom:1px solid var(--line)}.games-status-item{padding:17px 14px}.games-status-item:nth-child(3){border-right:0}.games-status-item strong{font-size:16px}.games-next{align-items:flex-start;flex-direction:column;padding:22px}.games-next .btn{width:100%}}
+\n</style>
 <link rel="stylesheet" href="styles.css?v=theme-4">
 
 
@@ -84,7 +99,13 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);fon
 <h1 class="btc-logo-heading"><span class="sr-only">BEYOND: Beyond the City</span><img class="btc-logo" src="assets/beyond-logo.svg" alt="BEYOND — Beyond the City"></h1>
 <p class="btc-heading-note">A WORLD WITHOUT A FINISH LINE.</p>
 </section>
-<section class="subpage-content btc-content">
+<section class="subpage-content btc-content"><section class="games-status" aria-label="Status proyek utama Rancakara Games">
+<div class="games-status-lead"><p class="eyebrow">FEATURED PROJECT · 001</p><h2>THE FIRST WORLD.</h2></div>
+<div class="games-status-item"><span>PROJECT</span><strong>BEYOND</strong></div>
+<div class="games-status-item"><span>DEVELOPMENT</span><strong>IN PROGRESS</strong></div>
+<div class="games-status-item"><span>PUBLIC RELEASE</span><strong>NOT AVAILABLE</strong></div>
+</section>
+
 <p class="eyebrow red">ORIGINAL GAME PROJECT · IN DEVELOPMENT</p>
 <div class="btc-intro">
 <div><p class="eyebrow">THE PROJECT</p><h2>THE CITY IS<br><em>JUST THE BEGINNING.</em></h2></div>
@@ -108,6 +129,7 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);fon
 </div>
 <p class="btc-development-note">CATATAN: INI ADALAH ARAH PENGEMBANGAN SAAT INI, BUKAN DAFTAR FITUR FINAL.</p>
 </section>
+<section class="games-next" aria-label="Ikuti perkembangan BEYOND"><div><h3>THE STORY IS JUST GETTING STARTED.</h3><p>BEYOND adalah proyek game utama yang saat ini diperkenalkan Rancakara Games. Ikuti pengumuman resmi saat pengembangan berlanjut.</p></div><a class="btn" href="news.html">FOLLOW THE JOURNEY ↗</a></section>
 <div class="btc-bottom">
 <p class="eyebrow red">THE JOURNEY STARTS HERE</p>
 <h2>SMALL BEGINNINGS.<br><em>BIG WORLDS.</em></h2>
