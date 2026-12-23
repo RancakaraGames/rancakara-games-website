@@ -106,8 +106,16 @@ footer{padding:clamp(38px,5vw,54px) clamp(24px,7vw,100px) 22px;background:#08080
 .header .menu{order:4;flex:0 0 44px}
 .header .brand{order:1}
 @media(max-width:760px){
-  .header .theme-toggle{margin-left:auto;min-height:40px}
-  .header .menu{margin-left:0}
+  /* Mobile header: hamburger left, centered studio mark, theme control right. */
+  .header{justify-content:flex-start}
+  .header .menu{order:1;flex:0 0 44px;margin:0;position:relative;z-index:2}
+  .header .brand{order:2;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:max-content;max-width:calc(100% - 150px);z-index:1}
+  .header .theme-toggle{order:3;flex:0 0 auto;margin-left:auto;min-height:40px;position:relative;z-index:2}
+  .header nav{order:4}
+}
+@media(max-width:380px){
+  .header .theme-toggle{width:40px;min-width:40px;padding:0;gap:0}
+  .header .theme-toggle>span:not(.theme-toggle-icon){display:none}
 }
 /* Additional light-theme surfaces used by page-specific layouts. */
 :root[data-theme="light"] .featured,
