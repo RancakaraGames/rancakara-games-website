@@ -22,6 +22,23 @@ footer{padding:clamp(38px,5vw,54px) clamp(24px,7vw,100px) 22px;background:#08080
 .footer-bottom{border-top:1px solid #252528;padding-top:18px;display:flex;justify-content:space-between;align-items:center;gap:12px 20px;flex-wrap:wrap;color:#888;font-size:9px;letter-spacing:1.1px}
 .footer-bottom a{display:inline-flex;align-items:center;min-height:44px;color:inherit}
 @media(max-width:760px){footer{padding:36px 24px 18px}.footer-main{align-items:flex-start;flex-direction:column;gap:18px;padding-bottom:26px}.footer-main>strong{text-align:left;font-size:20px}.footer-bottom{align-items:flex-start;flex-direction:column;gap:5px;font-size:9px}}
+
+/* Shared header and navigation system */
+.header{display:flex;align-items:center;justify-content:space-between}
+.header .brand{flex-shrink:0}
+.header .brand b{color:#fff}
+.header nav{align-items:center}
+.header nav a{display:flex;align-items:center;min-height:44px}
+.menu{min-width:44px;min-height:44px;align-items:center;justify-content:center}
+@media(max-width:760px){
+.header{height:66px}
+.header nav{display:none;position:absolute;top:66px;left:0;right:0;z-index:30;background:#101012;padding:16px 25px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:4px}
+.header nav.open{display:flex}
+.header nav a{min-height:44px;padding:8px 0}
+.header nav a.active:after{display:none}
+.header nav a[aria-current="page"]{color:#fff}
+.header nav a[aria-current="page"]:after{content:"";display:block;width:17px;height:2px;background:var(--red);margin-top:7px}
+}
 </style>
 </head><body>
 <header class="header"><a class="brand" href="index.html"><b>R</b><span>RANCAKARA<small>GAMES</small></span></a><button class="menu" type="button" aria-label="Toggle navigation menu" aria-controls="main-nav" aria-expanded="false">☰</button><nav id="main-nav" aria-label="Main navigation"><a class="active" href="index.html" aria-current="page">HOME</a><a href="games.html">GAMES</a><a href="news.html">NEWSWIRE</a><a href="studio.html">STUDIO</a><a href="support.html">SUPPORT</a></nav></header>
