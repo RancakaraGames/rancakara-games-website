@@ -17,7 +17,7 @@ footer{padding:clamp(38px,5vw,54px) clamp(24px,7vw,100px) 22px;background:#08080
 @media(max-width:760px){footer{padding:36px 24px 18px}.footer-main{align-items:flex-start;flex-direction:column;gap:18px;padding-bottom:26px}.footer-main>strong{text-align:left;font-size:20px}.footer-bottom{align-items:flex-start;flex-direction:column;gap:5px;font-size:9px}}
 
 /* Shared header and navigation system */
-.header{display:flex;align-items:center;justify-content:space-between}
+.header{height:78px;padding:0 clamp(22px,6vw,92px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12;background:#0b0b0cf2;position:sticky;top:0;z-index:20;backdrop-filter:blur(14px)}
 .header .brand{flex-shrink:0}
 .header .brand b{color:#fff}
 .header nav{display:flex;align-items:center;gap:clamp(18px,3vw,42px)}
